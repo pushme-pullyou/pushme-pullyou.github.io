@@ -15,7 +15,7 @@ Each animal has one job, and together they cover GitHub from a single repo on up
 | Tool | Scope | Dolittle character | Status |
 | --- | --- | --- | --- |
 | [TooToo]( https://pushme-pullyou.github.io/tootoo/ ) | One repo — drop it in and the repo becomes a browsable site | Too-Too the owl, the Doctor's accountant: keeps the books of one repo | Live — [source]( https://github.com/pushme-pullyou/tootoo ) |
-| GubGub | One user's whole domain, higher up — repos, gists, organizations, wikis, projects, actions, issues | Gub-Gub the pig, curious and always rooting about | In progress |
+| [GubGub]( https://pushme-pullyou.github.io/gubgub/app/ ) | One user or organization: their repos, organizations or people, projects and commits, with every file a click away | Gub-Gub the pig, curious and always rooting about | Live — [source]( https://github.com/pushme-pullyou/gubgub ) |
 | DabDab | All of GitHub — search out interesting users, organizations and repositories by tags and topics | Dab-Dab the duck, the housekeeper: knows where everything is kept | In progress |
 | JipJip | Notes — read and write Markdown notes kept in a repo, straight from the browser (the new [notesy]( https://github.com/theo-armour/sandbox/blob/main/0-apps/notesy/notesy.html )) | Jip the dog, the Doctor's faithful companion: fetches and carries | Prototype |
 | Pushme-Pullyou | Between the repos — the two-headed release flow: one head publishes each animal's numbered releases, the other lets every install pull the next one when its owner chooses | The pushmi-pullyu itself, who talks to and hears from GitHub both ways | At work in [TooToo's releases]( https://github.com/pushme-pullyou/tootoo/releases ), by the rules kept in [Dolittle]( https://github.com/pushme-pullyou/dolittle ) |
@@ -36,6 +36,10 @@ Old deep links to this domain are forwarded there automatically by [404.html]( 4
 * Theo Armour: <https://theo-armour.github.io/>
 
 ## Changelog
+
+### 2026-12-16
+
+* GubGub is live, and this site now runs on it
 
 ### 2026-11-23
 
